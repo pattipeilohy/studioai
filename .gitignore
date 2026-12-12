@@ -1,0 +1,20 @@
+# Local SQLite database & WAL files
+.editor.db
+.editor.db-shm
+.editor.db-wal
+
+# User projects & media files
+projects/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.env
